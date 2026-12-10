@@ -1,30 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:17:05.113Z",
-  "indices": {
-    "上证": {
-      "code": "000001",
-      "name": "上证",
-      "price": 3635.07,
-      "changePct": -0.12,
-      "change": -4.52,
-      "turnover": 685917037255.5
-    },
-    "深证": {
-      "code": "399001",
-      "name": "深证",
-      "price": 10667.45,
-      "changePct": -0.94,
-      "change": -100.73,
-      "turnover": 735905180699.4304
-    },
-    "创业板": {
-      "code": "399006",
-      "name": "创业板",
-      "price": 2304.29,
-      "changePct": -1.35,
-      "change": -31.55,
-      "turnover": 324761255071.01
-    }
-  },
+  "updatedAt": "2026-12-10T14:59:32.035Z",
+  "indices": {},
   "sectors": []
 }
